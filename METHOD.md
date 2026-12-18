@@ -52,7 +52,7 @@ If Jev answers 0.81, that person gets 81% of the points for inbound routing. The
 
 ## Data sources
 
-Nearly everything comes from public LinkedIn pages, read through HarvestAPI on Deepline at about $0.003 a profile. Profiles were re-read on 14 December 2026. Posts and comments were read on 18 November.
+Nearly everything comes from public LinkedIn pages, read through HarvestAPI on Deepline. Profiles were re-read on 14 December 2026. Posts and comments were read on 18 November.
 
 | What Jev reads | How much of it | People who had it, of 3,392 |
 | --- | --- | --- |
