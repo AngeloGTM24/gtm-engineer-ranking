@@ -52,7 +52,7 @@ If Jev answers 0.81, that person gets 81% of the points for inbound routing. The
 
 ## Data sources
 
-Nearly everything comes from public LinkedIn pages, read through HarvestAPI on Deepline. Profiles were re-read on 14 December 2026. Posts and comments were read on 18 November. The separate social list used a fresh read of posts and commenters from the last 30 days on 14 December. On 16 December I read every post from the last 30 days, and every comment on them, for the top 300 on this list. That newer read has changed one person's place so far.
+Nearly everything comes from public LinkedIn pages, read through HarvestAPI on Deepline. Profiles were re-read on 14 December 2026. Posts and comments were read on 18 November. The separate social list used a fresh read of posts and commenters from the last 30 days on 14 December. On 16 December I read every post from the last 30 days, and every comment on them, for the top 300 on this list.
 
 | What Jev reads | How much of it | People who had it, of 3,392 |
 | --- | --- | --- |
