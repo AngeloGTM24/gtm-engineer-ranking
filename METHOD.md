@@ -1,6 +1,6 @@
 # How the GTM engineer ranking works: all 65 questions
 
-By Steven Brady · last updated 17 December 2026
+By Steven Brady · last updated 18 December 2026
 
 I ranked 3,392 GTM engineers by asking 65 yes or no questions about what each person has built. This is every question, why it’s there, what counts as a yes, and how the answers turn into a rank.
 
@@ -77,8 +77,8 @@ Do they do this job now, and have they worked close enough to revenue teams to b
 | --- | --- | --- | --- | --- | --- |
 | **1. Builds now.** Is their current role hands-on building the systems a sales, marketing or revenue team runs on? | The whole list is about building. This one also scales the total score. | **Yes:** owns Clay tables, enrichment, routing, CRM automation, outbound infrastructure or sales agents for a team. **No:** sells, markets or recruits using tools, product software engineer, reporting-only analyst. | Current role title and description | 76 | 94 |
 | **2. Title matches the work.** Do their current duties match a GTM engineer title (building, not selling or booking meetings)? | Catches title inflation. Plenty of “GTM Engineers” are running SDR work. | **Yes:** title and duties both say build. **No:** GTM Engineer title over SDR or agency sales duties. | Title against the role description | 74 | 92 |
-| **3. Ops roots.** Have they worked in sales ops, revenue ops, marketing ops or GTM systems? | Clay’s hiring guide says most of the best come from ops. Intercom’s RevOps director calls no ops experience a red flag. | **Yes:** a past or current ops or systems seat. **No:** no ops seat anywhere. | Past titles | 95 | 99 |
-| **4. Sales seat.** Have they sat in a sales seat, or worked embedded with reps day to day? | Intercom looks for people who have sat in the seat. You build better when you’ve lived the problem. | **Yes:** SDR, AE, sales engineer or growth seat, or builds done with reps. **No:** never near a seller. | Past titles, role descriptions | 62 | 76 |
+| **3. Ops roots.** Have they worked in sales ops, revenue ops, marketing ops or GTM systems? | Clay’s hiring guide says most of the best come from ops. Alexander DeMoulin, Intercom’s director of RevOps, calls no ops experience a red flag. | **Yes:** a past or current ops or systems seat. **No:** no ops seat anywhere. | Past titles | 95 | 99 |
+| **4. Sales seat.** Have they sat in a sales seat, or worked embedded with reps day to day? | Intercom’s Alexander DeMoulin wants someone who “has sat in the sales seat before”. You build better when you’ve lived the problem. | **Yes:** SDR, AE, sales engineer or growth seat, or builds done with reps. **No:** never near a seller. | Past titles, role descriptions | 62 | 76 |
 | **5. Marketing ops.** Have they built marketing systems: marketing automation, lead lifecycle, attribution, campaign ops? | Webflow’s GTM engineer post asks for it. | **Yes:** Marketo, HubSpot marketing, Pardot, lifecycle stages, attribution. **No:** none. | Role descriptions, skills | 43 | 87 |
 | **6. Customer success ops.** Have they built post-sale systems: onboarding, renewals, health scores, expansion signals? | Clay’s own job post covers work after the sale. Most people skip it, so it separates. | **Yes:** post-sale or CS workflows named. **No:** none. | Role descriptions | 11 | 22 |
 | **7. Sales and marketing both.** Has one of their projects served both sales and marketing teams? | The Kiln’s interview guide asks about it. Shared systems are where most handoffs break. | **Yes:** a shared lead flow, handoff or routing project. **No:** only one side. | Role descriptions | 55 | 88 |
@@ -120,7 +120,7 @@ How deep do code, APIs, CRM and AI go? Each answer is worth up to 1.7 points.
 | **29. API integrations.** Have they built custom integrations on third-party APIs? | A technical question in The Kiln’s interview guide. | A named integration they built | Role descriptions, posts | 33 | 79 |
 | **30. Connects the stack.** Have they connected several GTM tools into one working stack? | Clay and Webflow both ask for it. | Data moving between named tools they wired up | Role descriptions | 55 | 96 |
 | **31. Low-code automation.** Do they build in n8n, Zapier, Make or Workato? | Named by Clay’s guide and The Kiln. | Named workflows in those tools | Role descriptions, skills, posts | 10 | 82 |
-| **32. Clay depth.** Do they build seriously in Clay (tables, waterfalls, Claygent, HTTP calls)? | Rippling treats not knowing tools like Clay as a red flag. | Clay builds described, a Clay expert or partner badge | Role descriptions, headline, posts | 14 | 59 |
+| **32. Clay depth.** Do they build seriously in Clay (tables, waterfalls, Claygent, HTTP calls)? | Rippling’s Noah Adelstein calls not knowing modern tools like Clay a red flag. | Clay builds described, a Clay expert or partner badge | Role descriptions, headline, posts | 14 | 59 |
 | **33. Salesforce depth.** Do they have hands-on Salesforce building experience (admin, Flow, Apex, data model, integrations)? | Webflow asks for it, and most bigger teams run on it. | Builds in Salesforce | Role descriptions, skills | 8 | 22 |
 | **34. HubSpot depth.** Do they build in HubSpot (workflows, custom objects, operations hub)? | A technical question in The Kiln’s guide. | HubSpot builds | Role descriptions, skills | 16 | 74 |
 | **35. Modern tools.** Do they use modern GTM tooling such as Clay, n8n or LLM tools in the work itself? | Rippling’s red flag again, asked more broadly. | Clay, n8n, Make, an LLM API, Claude or ChatGPT in their builds | Headline, role descriptions | 88 | 98 |
@@ -164,9 +164,9 @@ Each can take off up to 4.2 points.
 | **55. Outbound only.** Is their GTM work only outbound lead gen and cold email, with no other systems? | Clay calls it tunnel vision. Companies hiring in-house need the rest of the funnel. | Lists, sequences, deliverability, meetings booked, nothing else | 4% |
 | **56. Tools user only.** Do they only use GTM tools as a seller or marketer, without building? | Using Clay and building in Clay are different jobs. | Uses Outreach and Clay to send, builds nothing | 1% |
 | **57. Tool list, no outcome.** Does the profile list many tools with no builds or outcomes attached? | Clay calls it shiny object syndrome. | A long tool list and nothing shipped | 9% |
-| **58. Traditional channels only.** Is their experience only traditional marketing channels (events, print, brand) with no systems? | A Rippling red flag. | Channel marketing only | Under 1% |
-| **59. No GTM context.** Are they a software engineer with no GTM exposure at all? | Rippling warns about significant ramp time. | Engineering only, never near sales, marketing or revenue | Under 1% |
-| **60. No ops experience.** Have they never worked in or alongside ops (sales, rev or marketing ops)? | An Intercom red flag. | No ops seat and no ops duties | Under 1% |
+| **58. Traditional channels only.** Is their experience only traditional marketing channels (events, print, brand) with no systems? | A red flag for Rippling’s Noah Adelstein. | Channel marketing only | Under 1% |
+| **59. No GTM context.** Are they a software engineer with no GTM exposure at all? | Rippling’s Noah Adelstein says someone without a GTM background needs significant ramp time. | Engineering only, never near sales, marketing or revenue | Under 1% |
+| **60. No ops experience.** Have they never worked in or alongside ops (sales, rev or marketing ops)? | A red flag for Intercom’s Alexander DeMoulin. | No ops seat and no ops duties | Under 1% |
 
 ### Five that are only recorded
 
@@ -202,6 +202,17 @@ These never change a score. They help match someone to a role.
 | C | Up to 50% |
 | D | The rest |
 
+## Sources
+
+The “why it’s there” column draws on these. The Rippling and Intercom views are quoted in Clay’s guide.
+
+- [How to hire a GTM engineer](https://www.clay.com/blog/how-to-hire-a-gtm-engineer), Julia Govberg, Clay blog, 14 April 2026. It quotes Noah Adelstein of Rippling and Alexander DeMoulin, director of RevOps at Intercom.
+- GTM engineer job descriptions linked from that guide: [Clay](https://thegtme.com/api/v1/file/c1f6b121-243d-4058-900c-7c15e7a5a6e9.pdf), [OpenAI](https://thegtme.com/api/v1/file/bcd20c27-12ad-4b94-9dbd-da70d17f8c00.pdf) and [Webflow](https://thegtme.com/api/v1/file/47b24160-e969-4a60-be0b-ab74846c4c37.pdf).
+- [The Kiln GTME Interview Guide](https://thegtme.com/api/v1/file/1f3032ad-d873-445a-ae2d-d94e5ceb7c58.pdf), from Matthias Powell, co-founder of The Kiln.
+- Clay’s take-home examples: [outbound campaign creation](https://thegtme.com/api/v1/file/f8c43055-915c-4cda-8a8c-6a368896c6a8.pdf), [outbound reply rate analysis](https://thegtme.com/api/v1/file/fd81d5e2-079b-405b-b4a4-c567c97181ff.pdf) and [inbound lead analysis](https://thegtme.com/api/v1/file/7fd61ca8-f15a-48ac-a3cf-ceeb15bbde5f.pdf).
+
+The PDFs are hosted on thegtme.com, where the guide links to them.
+
 ## Where it falls short
 
 - **It grades the profile.** 577 of the 3,392 had no role descriptions at all. A great builder with a thin LinkedIn will place too low.
@@ -210,6 +221,6 @@ These never change a score. They help match someone to a role.
 - **Some questions overlap.** Writing code, Python or JavaScript, and API integrations often rise together, so coders get credit more than once.
 - **Claims aren’t checked.** If a profile says $2M in pipeline, Jev believes it.
 - **Posting helps.** Public proof, sharing workflows, community and peer points all favour people who post.
-- **The sources lean toward Clay.** Most of the questions come from Clay’s hiring guide and the material it links to.
+- **The sources lean toward Clay.** Most of the questions come from Clay’s hiring guide and the material it links to. See [Sources](#sources).
 
 If you think a question is wrong, missing or weighted badly, open an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) says how.
