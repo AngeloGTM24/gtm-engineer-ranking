@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Broader ideas and debate
+    url: https://github.com/kith-contact/gtm-engineer-ranking/discussions
+    about: Peer points, grades, or whether a ranking like this should exist at all.

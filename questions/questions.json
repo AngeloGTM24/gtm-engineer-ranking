@@ -1,0 +1,770 @@
+{
+  "model": "jev-1.14.0 (TypeSafe)",
+  "answer": "each question is a noul: Jev returns the probability, 0 to 1, that the answer is yes",
+  "scored": [
+    {
+      "id": "builds_now",
+      "n": 1,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Is their current role hands-on building the systems a sales, marketing or revenue team runs on?",
+      "criteria": {
+        "true": "Owns Clay tables, enrichment, routing, CRM automation, outbound infrastructure or sales agents for a team",
+        "false": "Sells, markets or recruits using tools; product-facing software engineer; reporting-only analyst"
+      }
+    },
+    {
+      "id": "gtme_title_matches_work",
+      "n": 2,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Do their current duties match a GTM engineer title (building, not selling or booking meetings)?",
+      "criteria": {
+        "true": "Title and duties both say build",
+        "false": "\"GTM Engineer\" title over SDR or agency sales duties"
+      }
+    },
+    {
+      "id": "ops_roots",
+      "n": 3,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Have they worked in sales ops, revenue ops, marketing ops or GTM systems?",
+      "criteria": {
+        "true": "A past or current ops or systems seat",
+        "false": "No ops seat anywhere"
+      }
+    },
+    {
+      "id": "sales_seat",
+      "n": 4,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Have they sat in a sales seat, or worked embedded with reps day to day?",
+      "criteria": {
+        "true": "SDR, AE, sales engineer or growth seat, or builds done with the reps",
+        "false": "Never near a seller"
+      }
+    },
+    {
+      "id": "marketing_ops",
+      "n": 5,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Have they built marketing systems: marketing automation, lead lifecycle, attribution, campaign ops?",
+      "criteria": {
+        "true": "Marketo, HubSpot marketing, Pardot, lifecycle stages, attribution",
+        "false": "None"
+      }
+    },
+    {
+      "id": "customer_success_ops",
+      "n": 6,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Have they built post-sale systems: onboarding, renewals, health scores, expansion signals?",
+      "criteria": {
+        "true": "Post-sale or CS workflows named",
+        "false": "None"
+      }
+    },
+    {
+      "id": "sales_and_marketing_both",
+      "n": 7,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Has one of their projects served both sales and marketing teams?",
+      "criteria": {
+        "true": "A shared lead flow, handoff or routing project",
+        "false": "Only one side"
+      }
+    },
+    {
+      "id": "cross_functional_partner",
+      "n": 8,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Do they describe working with GTM leaders to turn business goals into systems?",
+      "criteria": {
+        "true": "\"Partnered with sales leadership\", requirements gathered",
+        "false": "Took tickets only"
+      }
+    },
+    {
+      "id": "years_4_plus",
+      "n": 9,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Do they have 4+ years in GTM systems, revenue ops, sales architecture or engineering?",
+      "criteria": {
+        "true": "4+ years across those seats",
+        "false": "Under 4"
+      }
+    },
+    {
+      "id": "fast_moving_company",
+      "n": 10,
+      "section": "role",
+      "type": "noul",
+      "instructions": "Have they done this at a fast-growing startup or scale-up?",
+      "criteria": {
+        "true": "Seed to growth-stage company, hypergrowth named",
+        "false": "Only large, slow-moving companies"
+      }
+    },
+    {
+      "id": "whole_funnel",
+      "n": 11,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Does their work cover two or more funnel stages beyond outbound?",
+      "criteria": {
+        "true": "Outbound plus inbound, scoring, opps or post-sale",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "inbound_routing",
+      "n": 12,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they built inbound lead routing or speed-to-lead systems?",
+      "criteria": {
+        "true": "Form-to-rep routing, round robin, speed-to-lead",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "lead_scoring",
+      "n": 13,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they built lead or account scoring, or ICP fit models?",
+      "criteria": {
+        "true": "Scoring models, ICP tiers, fit grades",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "intent_signals",
+      "n": 14,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they built outbound or alerts triggered by intent or buying signals?",
+      "criteria": {
+        "true": "Job changes, funding, hiring, web visits, product usage as triggers",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "enrichment_waterfalls",
+      "n": 15,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they built enrichment pipelines across several data providers?",
+      "criteria": {
+        "true": "Waterfalls, fallback providers, enrichment in Clay",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "outbound_infrastructure",
+      "n": 16,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they built outbound infrastructure: domains, inboxes, deliverability, sequencing at scale?",
+      "criteria": {
+        "true": "Domains, warmup, deliverability, sequencers",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "opportunity_management",
+      "n": 17,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they built opportunity or pipeline management workflows (stages, deal desk, next steps)?",
+      "criteria": {
+        "true": "Opp workflows, stage automation, deal desk",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "forecasting",
+      "n": 18,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they built forecasting or pipeline reporting systems?",
+      "criteria": {
+        "true": "Forecast models, Clari, pipeline dashboards they built",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "handoffs",
+      "n": 19,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they built handoffs between teams (SDR to AE, sales to CS)?",
+      "criteria": {
+        "true": "Handoff automation, routing between teams",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "abm",
+      "n": 20,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they run account-based systems (6sense, Demandbase, target account lists)?",
+      "criteria": {
+        "true": "ABM tooling or target account programs",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "product_led_signals",
+      "n": 21,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they turned product usage into sales signals (product-qualified leads, usage alerts)?",
+      "criteria": {
+        "true": "PQLs, usage-based routing",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "data_quality",
+      "n": 22,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Have they owned CRM data quality: dedupe, normalisation, hygiene, governance?",
+      "criteria": {
+        "true": "Dedupe rules, data governance, cleanup projects",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "analytics_reporting",
+      "n": 23,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Do they analyse GTM data to find what drives results (reply rates, conversion, segments)?",
+      "criteria": {
+        "true": "Funnel analysis, conversion studies, dashboards they built",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "experiments",
+      "n": 24,
+      "section": "funnel",
+      "type": "noul",
+      "instructions": "Do they run tests: A/B tests, pilots, hypotheses checked against data?",
+      "criteria": {
+        "true": "Named experiments and what they learned",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "writes_code",
+      "n": 25,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they write code or build directly on APIs (Python, JavaScript or TypeScript, SQL, Apex, webhooks, scripts)?",
+      "criteria": {
+        "true": "Named languages or API builds",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "python_or_js",
+      "n": 26,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they write Python, JavaScript or TypeScript specifically?",
+      "criteria": {
+        "true": "Named, with something built",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "sql_data",
+      "n": 27,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they work in SQL or with product, usage or warehouse data?",
+      "criteria": {
+        "true": "SQL, dbt, Snowflake, BigQuery, product data",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "data_engineering",
+      "n": 28,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Have they built data pipelines: warehouse syncs, reverse ETL, dbt models?",
+      "criteria": {
+        "true": "Census, Hightouch, dbt, warehouse to CRM syncs",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "api_integrations",
+      "n": 29,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Have they built custom integrations on third-party APIs?",
+      "criteria": {
+        "true": "A named integration they built",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "integrates_stack",
+      "n": 30,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Have they connected several GTM tools into one working stack?",
+      "criteria": {
+        "true": "Data moving between named tools they wired up",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "low_code_automation",
+      "n": 31,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they build in n8n, Zapier, Make or Workato?",
+      "criteria": {
+        "true": "Named workflows in those tools",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "clay_depth",
+      "n": 32,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they build seriously in Clay (tables, waterfalls, Claygent, HTTP calls)?",
+      "criteria": {
+        "true": "Clay builds described, a Clay expert or partner badge",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "salesforce_depth",
+      "n": 33,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they have hands-on Salesforce building experience (admin, Flow, Apex, data model, integrations)?",
+      "criteria": {
+        "true": "Builds in Salesforce",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "hubspot_depth",
+      "n": 34,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they build in HubSpot (workflows, custom objects, operations hub)?",
+      "criteria": {
+        "true": "HubSpot builds",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "modern_tools",
+      "n": 35,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they use modern GTM tooling such as Clay, n8n or LLM tools in the work itself?",
+      "criteria": {
+        "true": "Clay, n8n, Make, an LLM API, Claude or ChatGPT in their builds",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "llm_agents",
+      "n": 36,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Have they built LLM-powered agents, copilots or AI automations that a revenue team actually uses?",
+      "criteria": {
+        "true": "A named agent or AI workflow in use",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "ai_in_production",
+      "n": 37,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Has an AI build of theirs gone from prototype to daily use?",
+      "criteria": {
+        "true": "\"Shipped\", \"in production\", used by a team",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "full_stack_apps",
+      "n": 38,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Have they built full applications or internal tools (web apps, Retool, Lovable, Bolt)?",
+      "criteria": {
+        "true": "A built app or internal tool",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "engineering_background",
+      "n": 39,
+      "section": "technical",
+      "type": "noul",
+      "instructions": "Do they have a software, data or engineering background (degree or past seat)?",
+      "criteria": {
+        "true": "CS degree, past engineering or data seat",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "revenue_outcome",
+      "n": 40,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Does the profile tie their builds to a revenue or funnel result?",
+      "criteria": {
+        "true": "Pipeline, conversion, reply rate, speed to lead or deal velocity, ideally with a number",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "quantified_impact",
+      "n": 41,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Do they give numbers for their impact?",
+      "criteria": {
+        "true": "\"Cut response time 80%\", \"$2M pipeline\"",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "shipped_for_team",
+      "n": 42,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Have they shipped systems a company's own team runs on, as an employee or embedded?",
+      "criteria": {
+        "true": "Built and runs it inside one company",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "owns_the_stack",
+      "n": 43,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Do they own a company's GTM stack end to end, not one tool in it?",
+      "criteria": {
+        "true": "\"Own our GTM stack\", \"architected our revenue systems\"",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "built_from_scratch",
+      "n": 44,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Have they built a GTM system or function from nothing?",
+      "criteria": {
+        "true": "First or founding GTM, ops or growth seat; \"built from scratch\"",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "redesigned_process",
+      "n": 45,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Have they redesigned a GTM process, not only automated an existing one?",
+      "criteria": {
+        "true": "Changed how a team works, not just added a tool",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "adoption_and_docs",
+      "n": 46,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Do they write documentation or train teams so their builds get used?",
+      "criteria": {
+        "true": "Enablement, documentation, training reps on tools",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "led_projects",
+      "n": 47,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Have they led GTM systems projects or managed others doing this work?",
+      "criteria": {
+        "true": "Led a project, managed a team or contractors",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "self_taught",
+      "n": 48,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Is there evidence they teach themselves new tech?",
+      "criteria": {
+        "true": "A self-taught language, a side build, moved into GTM by building",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "career_pivot_by_building",
+      "n": 49,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Did they move into this from another field by building their way in?",
+      "criteria": {
+        "true": "Designer, marketer, seller or analyst turned builder",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "side_projects",
+      "n": 50,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Do they build things outside their job: tools, templates, open source, experiments?",
+      "criteria": {
+        "true": "Named side builds",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "public_proof",
+      "n": 51,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Do they show their work publicly (GitHub, portfolio, write-ups of real builds)?",
+      "criteria": {
+        "true": "Links or detailed build posts",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "shares_workflows",
+      "n": 52,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Do they post about automations or workflows they've built?",
+      "criteria": {
+        "true": "LinkedIn posts or videos walking through a build",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "community_active",
+      "n": 53,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Are they active in GTM engineering or RevOps communities?",
+      "criteria": {
+        "true": "Clay community, GTM Engineer Lab, RevOps groups, speaking, meetups",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "came_from_clay_icp",
+      "n": 54,
+      "section": "ships",
+      "type": "noul",
+      "instructions": "Have they used Clay to solve their own team's problems before joining a GTM engineering seat?",
+      "criteria": {
+        "true": "A seller or marketer who built in Clay for their own pipeline",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "outbound_only",
+      "n": 55,
+      "section": "penalty",
+      "type": "noul",
+      "instructions": "Is their GTM work only outbound lead gen and cold email, with no other systems?",
+      "criteria": {
+        "true": "Lists, sequences, deliverability, meetings booked, nothing else",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "tools_user_only",
+      "n": 56,
+      "section": "penalty",
+      "type": "noul",
+      "instructions": "Do they only use GTM tools as a seller or marketer, without building?",
+      "criteria": {
+        "true": "Uses Outreach and Clay to send, builds nothing",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "tool_list_no_outcome",
+      "n": 57,
+      "section": "penalty",
+      "type": "noul",
+      "instructions": "Does the profile list many tools with no builds or outcomes attached?",
+      "criteria": {
+        "true": "A long tool list and nothing shipped",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "traditional_channels_only",
+      "n": 58,
+      "section": "penalty",
+      "type": "noul",
+      "instructions": "Is their experience only traditional marketing channels (events, print, brand) with no systems?",
+      "criteria": {
+        "true": "Channel marketing only",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "no_gtm_context",
+      "n": 59,
+      "section": "penalty",
+      "type": "noul",
+      "instructions": "Are they a software engineer with no GTM exposure at all?",
+      "criteria": {
+        "true": "Engineering only, never near sales, marketing or revenue",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "no_ops_experience",
+      "n": 60,
+      "section": "penalty",
+      "type": "noul",
+      "instructions": "Have they never worked in or alongside ops (sales, rev or marketing ops)?",
+      "criteria": {
+        "true": "No ops seat and no ops duties",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "agency_or_freelance",
+      "n": 61,
+      "section": "recorded only",
+      "type": "noul",
+      "instructions": "Is their current GTM work done through their own agency, consultancy or freelance practice?",
+      "criteria": {
+        "true": "Own agency or freelance",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "content_or_course_only",
+      "n": 62,
+      "section": "recorded only",
+      "type": "noul",
+      "instructions": "Is their current work mainly creating content, courses or community, without building for a team?",
+      "criteria": {
+        "true": "Creator, course seller, newsletter",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "founder_now",
+      "n": 63,
+      "section": "recorded only",
+      "type": "noul",
+      "instructions": "Are they currently running their own company?",
+      "criteria": {
+        "true": "Founder or CEO of their own company",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "student_or_intern",
+      "n": 64,
+      "section": "recorded only",
+      "type": "noul",
+      "instructions": "Are they a student, intern or in their first year of work?",
+      "criteria": {
+        "true": "Student, intern, new grad",
+        "false": "Nothing in the profile shows this"
+      }
+    },
+    {
+      "id": "short_stints",
+      "n": 65,
+      "section": "recorded only",
+      "type": "noul",
+      "instructions": "Have their last three roles each lasted under a year?",
+      "criteria": {
+        "true": "Three short stints in a row",
+        "false": "Nothing in the profile shows this"
+      }
+    }
+  ],
+  "gates": {
+    "is_gtme": {
+      "use": "to be ranked, the headline says GTM engineer or close to it, or this is a yes",
+      "type": "noul",
+      "instructions": "Is this person a GTM engineer, or doing GTM engineering work today, whatever their title says? GTM engineering means building the systems a revenue team runs on: data and enrichment pipelines, lead routing and scoring, outbound infrastructure, CRM automation, AI agents for sales and marketing, usually with tools like Clay, n8n, APIs and code. It counts if they build these for their own company, as a consultant or agency, or as a founder who still builds. It does not count if they mainly sell, manage a sales team, recruit, do marketing or content without building systems, do general software or data work unrelated to revenue teams, or only did this work in the past.",
+      "criteria": {
+        "true": "a GTM engineer or doing that work today",
+        "false": "not a GTM engineer"
+      }
+    },
+    "beyond_outbound": {
+      "use": "below 0.2, a person cannot place above #201 unless exempted by hand",
+      "type": "noul",
+      "instructions": "Has this person built GTM systems beyond cold outbound? Cold outbound means email and LinkedIn sequences, list building and enrichment for prospecting, deliverability, copy, and running outbound campaigns for clients. Beyond outbound means systems a revenue team runs on every day: CRM architecture and automation, lead routing and scoring, revenue operations, data pipelines and warehouses, product usage signals, forecasting, internal AI agents and tools for sales, marketing or customer success. Judge from the roles, descriptions and posts. Answer true if they show real work beyond outbound, false if nearly all of their GTM work is outbound or lead generation.",
+      "criteria": {
+        "true": "has built GTM systems beyond outbound",
+        "false": "mostly an outbound or lead generation person"
+      }
+    }
+  },
+  "labels": {
+    "seller": {
+      "use": "the background line on a share page; never changes the score",
+      "type": "noul",
+      "instructions": "Has this person worked in sales, carrying a quota or a pipeline target? Count SDR, BDR, account executive, account manager, sales manager or sales leader roles, and founders who say they sold the product themselves. Judge from the roles and descriptions.",
+      "criteria": {
+        "true": "has a sales background",
+        "false": "has never worked in sales"
+      }
+    },
+    "developer": {
+      "use": "the background line on a share page; never changes the score",
+      "type": "noul",
+      "instructions": "Has this person worked as a software developer or engineer outside GTM tooling? Count software engineer, developer, data engineer, data scientist, solutions or sales engineer with real coding, and a computer science or engineering degree followed by technical work. No-code tools like Clay, Zapier or n8n alone don't count.",
+      "criteria": {
+        "true": "has a developer background",
+        "false": "has no developer background"
+      }
+    },
+    "junior": {
+      "use": "the background line on a share page; never changes the score",
+      "type": "noul",
+      "instructions": "Is this person early in their career: under five years since their first full-time job, and nearly all of that time in GTM engineering, growth engineering or Clay-style automation roles, with no sales or software engineering job before it? Internships don't count as a prior career.",
+      "criteria": {
+        "true": "junior, only ever a GTM engineer",
+        "false": "five or more years, or a prior career"
+      }
+    }
+  }
+}

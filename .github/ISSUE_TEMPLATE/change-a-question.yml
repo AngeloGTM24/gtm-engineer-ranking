@@ -1,0 +1,32 @@
+name: Change a question
+description: A question is wrong, missing, or weighted badly
+title: "Question: "
+labels: ["question-change"]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Which question?
+      description: Its number and name from METHOD.md, or "new" for one that's missing.
+      placeholder: "51. Public proof"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong with it?
+      description: If you can, describe a real profile it gets wrong, without naming the person.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What should it be instead?
+      description: New wording, a different weight, or removing it.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A hiring guide, job post or data that backs this up. Optional.
