@@ -4,6 +4,8 @@ How 3,392 GTM engineers were ranked: every question, how each answer is scored, 
 
 Created by Steven Brady ([@misterbrady](https://github.com/misterbrady)) at LFGTME. Published with [Kith](https://kith.contact).
 
+Much of the structure is built on Clay's [How to hire a GTM engineer](https://www.clay.com/blog/how-to-hire-a-gtm-engineer) by Julia Govberg, and the job descriptions, interview guide and take-home examples it links to. [METHOD.md](METHOD.md#sources) lists them all.
+
 ## What's here
 
 | File | What it is |

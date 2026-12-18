@@ -4,6 +4,8 @@ By Steven Brady · last updated 18 December 2026
 
 I ranked 3,392 GTM engineers by asking 65 yes or no questions about what each person has built. This is every question, why it’s there, what counts as a yes, and how the answers turn into a rank.
 
+Much of the structure is built on Clay’s [How to hire a GTM engineer](https://www.clay.com/blog/how-to-hire-a-gtm-engineer) by Julia Govberg, and the attachments in it: the Clay, OpenAI and Webflow job descriptions, The Kiln’s interview guide and Clay’s three take-home examples. Most questions trace back to one of them. They’re all listed under [Sources](#sources).
+
 ## How a profile becomes a rank
 
 1. **Read the profile.** A scraper pulls the public LinkedIn profile and recent posts.

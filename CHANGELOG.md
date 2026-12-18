@@ -4,6 +4,7 @@ Newest first. Each entry says what changed and why.
 
 | Date | Change | Why |
 | --- | --- | --- |
+| 18 Dec 2026 | README and METHOD.md now say up front that much of the structure is built on Clay’s hiring guide and its attachments | Credit where the method came from, at the top where people read it |
 | 18 Dec 2026 | Sources added to METHOD.md, and the Rippling and Intercom reasons now name who said them. Question 59’s reason reworded to match the quote | The reasons quoted companies with no link, and the ramp time quote covers anyone without a GTM background, software engineers included |
 | 18 Dec 2026 | Method published here | So anyone can check it and suggest improvements |
 | 16 Dec 2026 | Every post from the last 30 days, and every comment on them, read for the top 300. | Peer points came from each person's top 3 posts, which missed commenters for people who post a lot |
