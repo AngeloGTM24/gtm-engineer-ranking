@@ -1,6 +1,7 @@
 """The score math, given Jev's 65 answers for one person. Peer points and the hand-placed caps in METHOD.md are added after this.
 
     python3 scoring.py answers.json    # {"builds_now": 0.93, "writes_code": 0.4, ...}
+    python3 scoring.py response.json   # Jev export with an "answers" object
 """
 import json, sys
 
@@ -25,6 +26,36 @@ def grade(rank, ranked):
     return 'A' if p <= .05 else 'B' if p <= .20 else 'C' if p <= .50 else 'D'
 
 
+def cli_answers(data):
+    if not isinstance(data, dict):
+        raise ValueError('expected a JSON object')
+    if 'answers' not in data:
+        export_metadata = {'model', 'usage', 'evaluation_time_ms'}
+        if not export_metadata.isdisjoint(data) and not any(q['id'] in data for q in Q):
+            raise ValueError('Jev response is missing its answers object')
+        return data
+
+    answers = data['answers']
+    if not isinstance(answers, dict):
+        raise ValueError('expected a Jev answers object')
+    probabilities = {}
+    for section_ids in (*SECTIONS.values(), PENALTY):
+        for key in section_ids:
+            answer = answers.get(key)
+            if not isinstance(answer, dict) or answer.get('type') != 'noul':
+                raise ValueError(f'{key}: missing or invalid Jev noul answer')
+            probability = answer.get('noul')
+            if type(probability) not in (int, float) or not 0 <= probability <= 1:
+                raise ValueError(f'{key}: expected a probability between 0 and 1')
+            probabilities[key] = probability
+    return probabilities
+
+
 if __name__ == '__main__':
-    total, parts = score(json.load(open(sys.argv[1])))
+    try:
+        with open(sys.argv[1]) as source:
+            answers = cli_answers(json.load(source))
+    except ValueError as error:
+        sys.exit(f'Cannot score input: {error}')
+    total, parts = score(answers)
     print(f'profile score {total} of 100', parts)
