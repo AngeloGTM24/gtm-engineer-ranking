@@ -225,4 +225,18 @@ The PDFs are hosted on thegtme.com, where the guide links to them.
 - **Posting helps.** Public proof, sharing workflows, community and peer points all favour people who post.
 - **The sources lean toward Clay.** Most of the questions come from Clay’s hiring guide and the material it links to. See [Sources](#sources).
 
+### Finding builders whose work lives inside a company
+
+An internal workflow can be a useful reason to call someone even when there is no public demo. Search role descriptions for terms like “lead routing”, “account matching”, “renewal alerts” or “campaign attribution”. Look across RevOps, Sales Ops, lifecycle marketing, CRM administration and quota-carrying roles. A specific handoff and the team that relies on it are good leads for a conversation.
+
+On the first call, ask about one build.
+
+> Which workflow would a rep notice if it stopped tomorrow? Walk me through one record. What triggered it, what did the rep see, and which decision did you personally build?
+>
+> Tell me about one record that went to the wrong place. How did you find it, what did you change, and how did you check the fix?
+
+For example, a fictional Sales Ops analyst mentions fixing demo-request routing. A useful answer is that they added an existing-owner check before round robin, Sales leadership approved the exception, and the analyst replayed missed requests and checked the next week’s live assignments.
+
+Record the candidate’s contribution, who relied on it, and how they checked it. If they give a business result, ask who measured it and over what period. Mark what you could verify and what the candidate reported. An anonymized walkthrough works for a private build. This is an interview prompt and carries no ranking weight.
+
 If you think a question is wrong, missing or weighted badly, open an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) says how.
