@@ -47,7 +47,7 @@ Each question has three parts: the question itself, what a yes looks like, and w
 If Jev answers 0.81, that person gets 81% of the points for inbound routing. There is no cutoff, so a “maybe” earns less than a “clearly yes”.
 
 - **The method is the same for all 65.** Jev sees the whole profile for every question. It isn’t pointed at one field. The “Where it shows up” column below is where the evidence usually sits.
-- **Silence counts as a no.** Outside the Role section, the no case is always “Nothing in the profile shows this”. The score measures what you’ve shown, so skills you left off your profile score low.
+- **Silence counts as a no.** Many questions use “Nothing in the profile shows this” as the no case. For low-code automation, the no case also covers an unbuilt plan or a workflow the person only used. The score measures what you’ve shown, so skills you left off your profile score low.
 - **An answer near 0.5 means ****Jev can’t tell****.** It says nothing about skill level.
 - **Code does the math.** Jev never sees the score, the rank or anyone else’s profile.
 - **The model version is pinned** to `jev-1.14.0`, so everyone gets the same judge.
@@ -90,7 +90,7 @@ Do they do this job now, and have they worked close enough to revenue teams to b
 
 ## Funnel: 14 questions
 
-Which parts of the funnel have they built? Each answer is worth up to 1.8 points. From here on, a no always means nothing in the profile shows it.
+Which parts of the funnel have they built? Each answer is worth up to 1.8 points. In this section, a no means nothing in the profile shows it.
 
 | Question | Why it’s there | Counts as yes | Where it shows up | Median | Top 200 |
 | --- | --- | --- | --- | --- | --- |
@@ -121,7 +121,7 @@ How deep do code, APIs, CRM and AI go? Each answer is worth up to 1.7 points.
 | **28. Data engineering.** Have they built data pipelines: warehouse syncs, reverse ETL, dbt models? | Clay’s guide includes automating data pipelines in the job. | Census, Hightouch, dbt, warehouse to CRM syncs | Role descriptions | 14 | 20 |
 | **29. API integrations.** Have they built custom integrations on third-party APIs? | A technical question in The Kiln’s interview guide. | A named integration they built | Role descriptions, posts | 33 | 79 |
 | **30. Connects the stack.** Have they connected several GTM tools into one working stack? | Clay and Webflow both ask for it. | Data moving between named tools they wired up | Role descriptions | 55 | 96 |
-| **31. Low-code automation.** Do they build in n8n, Zapier, Make or Workato? | Named by Clay’s guide and The Kiln. | Named workflows in those tools | Role descriptions, skills, posts | 10 | 82 |
+| **31. Low-code automation.** Do they build in n8n, Zapier, Make or Workato? | Named by Clay’s guide and The Kiln. | A named workflow the person built in one of those tools. A working test counts. | Role descriptions, skills, posts | 10 | 82 |
 | **32. Clay depth.** Do they build seriously in Clay (tables, waterfalls, Claygent, HTTP calls)? | Rippling’s Noah Adelstein calls not knowing modern tools like Clay a red flag. | Clay builds described, a Clay expert or partner badge | Role descriptions, headline, posts | 14 | 59 |
 | **33. Salesforce depth.** Do they have hands-on Salesforce building experience (admin, Flow, Apex, data model, integrations)? | Webflow asks for it, and most bigger teams run on it. | Builds in Salesforce | Role descriptions, skills | 8 | 22 |
 | **34. HubSpot depth.** Do they build in HubSpot (workflows, custom objects, operations hub)? | A technical question in The Kiln’s guide. | HubSpot builds | Role descriptions, skills | 16 | 74 |

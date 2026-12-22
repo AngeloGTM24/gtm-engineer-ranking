@@ -340,7 +340,7 @@
       "instructions": "Do they build in n8n, Zapier, Make or Workato?",
       "criteria": {
         "true": "Named workflows in those tools",
-        "false": "Nothing in the profile shows this"
+        "false": "No evidence they built one. A design that stayed on paper, a tool list, or using a workflow someone else built does not count."
       }
     },
     {
