@@ -351,7 +351,7 @@
       "instructions": "Do they build seriously in Clay (tables, waterfalls, Claygent, HTTP calls)?",
       "criteria": {
         "true": "Clay builds described, a Clay expert or partner badge",
-        "false": "Nothing in the profile shows this"
+        "false": "No evidence of their own Clay build or a Clay expert or partner badge. Listing Clay, planning a build, or using someone else’s table or results alone does not count."
       }
     },
     {
@@ -362,7 +362,7 @@
       "instructions": "Do they have hands-on Salesforce building experience (admin, Flow, Apex, data model, integrations)?",
       "criteria": {
         "true": "Builds in Salesforce",
-        "false": "Nothing in the profile shows this"
+        "false": "No evidence they built or configured anything in Salesforce. Listing Salesforce, planning a build, or using records or flows someone else configured does not count."
       }
     },
     {
@@ -373,7 +373,7 @@
       "instructions": "Do they build in HubSpot (workflows, custom objects, operations hub)?",
       "criteria": {
         "true": "HubSpot builds",
-        "false": "Nothing in the profile shows this"
+        "false": "No evidence they built or configured anything in HubSpot. Listing HubSpot, planning a build, or using records or workflows someone else configured does not count."
       }
     },
     {

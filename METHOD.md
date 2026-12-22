@@ -47,7 +47,7 @@ Each question has three parts: the question itself, what a yes looks like, and w
 If Jev answers 0.81, that person gets 81% of the points for inbound routing. There is no cutoff, so a “maybe” earns less than a “clearly yes”.
 
 - **The method is the same for all 65.** Jev sees the whole profile for every question. It isn’t pointed at one field. The “Where it shows up” column below is where the evidence usually sits.
-- **Silence counts as a no.** Many questions use “Nothing in the profile shows this” as the no case. For low-code automation, the no case also covers an unbuilt plan or a workflow the person only used. The score measures what you’ve shown, so skills you left off your profile score low.
+- **Silence counts as a no.** Many questions use “Nothing in the profile shows this” as the no case. For Q31 to Q34, using a workflow someone else built or describing a plan that stayed on paper is insufficient. A working test or a branch the person configured can show ownership. Q32 also accepts a Clay expert or partner badge. The score measures what you’ve shown, so skills you left off your profile score low.
 - **An answer near 0.5 means ****Jev can’t tell****.** It says nothing about skill level.
 - **Code does the math.** Jev never sees the score, the rank or anyone else’s profile.
 - **The model version is pinned** to `jev-1.14.0`, so everyone gets the same judge.
